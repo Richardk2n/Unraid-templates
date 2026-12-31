@@ -14,7 +14,7 @@
   <WebUI>http://[IP]:[PORT:1337]</WebUI>
   <TemplateURL>https://raw.githubusercontent.com/Richardk2n/Unraid-templates/master/4gaBoards/4gaBoards.xml</TemplateURL>
   <Icon>https://raw.githubusercontent.com/Richardk2n/Unraid-templates/master/4gaBoards/4ga_favicon192w.png</Icon>
-  <ExtraParams/>
+  <ExtraParams>--user 0:0</ExtraParams>
   <PostArgs/>
   <CPUset/>
   <DonateText>Donations</DonateText>
